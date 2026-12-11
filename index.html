@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="icon" type="image/x-icon" href="./assest/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
+
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="./assest/css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2 class="head">
+            Todo List
+        </h2>
+        <!-- Task entry and list -->
+        <div class="create-todo">
+            <input onkeypress="enterKey(event)" type="text" id="inputTodo" placeholder="Add some todo ..">
+            <button onclick="addTodo()">
+                <i class="bx bx-plus"></i>
+            </button>
+        </div>
+
+        <div class="task-list">
+        </div>
+
+        <!-- Task summary and clear action -->
+        <div class="foot">
+            <span>You have <span id="countPendingTasks">0</span> pending tasks</span>
+            <div class="clear-actions">
+                <button id="clearCheckedButton" onclick="clearChecked()" disabled>
+                    Clear Checked (<span id="countCheckedTasks">0</span>)
+                </button>
+                <button onclick="clearAll()">Clear All</button>
+            </div>
+        </div>
+    </div>
+    </div>
+    <script src="./assest/js/script.js"></script>
+</body>
+
+</html>

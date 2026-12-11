@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito", sans-serif;
+}
+
+body {
+    background: linear-gradient(to top, #3758ea, #000000);
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 22px;
+    max-width: 300px;
+    max-height: min(500px, calc(100vh - 40px));
+    box-shadow: 15px 15px 30px rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+}
+
+.head {
+    padding-bottom: 15px;
+    border-bottom: solid 1.5px #b9b0b0;
+}
+
+.create-todo {
+    margin: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    min-height: 35px;
+}
+
+.create-todo input {
+    width: 85%;
+    padding: 0 10px;
+    background-color: #aec5f9;
+    border-radius: 6px;
+    border: none;
+}
+
+.create-todo input:focus {
+    outline: solid 2px #7180c4;
+}
+
+.create-todo button {
+    width: 35px;
+    background: #5a72e0;
+    color: #fff;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    transition: 0.1s;
+}
+
+.create-todo button:active {
+    transform: scale(1.1);
+}
+
+.create-todo button:hover {
+    background: #5a72e0;
+    transition: 0.1s ease-in-out;
+    border: none;
+}
+
+.task-list {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+}
+.task-list::-webkit-scrollbar{
+    width: 0;
+}
+.task {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    padding: 5px 0;
+}
+
+.task span {
+    flex: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.task .check-btn {
+    width: 20px;
+    background: none;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.1s;
+    border: solid 2px #5a72e0;
+    border-radius: 6px;
+}
+
+.task .check-btn i {
+    font-size: 16px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.task .delete-btn {
+    width: 35px;
+    height: 35px;
+    background: none;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.1s;
+    border: none;
+    border-radius: 30px;
+}
+
+.task .delete-btn:hover {
+    background: #ff000020;
+    color: red;
+}
+
+.foot {
+    padding-top: 20px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 15px;
+    border-top: solid 1.5px #b9b0b0;
+}
+
+.clear-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.foot button {
+    flex: 1;
+    background: #5a72e0;
+    color: #fff;
+    padding: 8px;
+    border-radius: 22px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+}
+
+.foot button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.foot button:active {
+    transform: scale(0.9);
+    border: solid 1.7px #353ee7;
+}
+
+.foot button:hover {
+    background: #3758ea;
+    transition: 0.1s ease-in-out;
+    border: none;
+}
+.task.true .check-btn{
+background: #3758ea;
+}
+.task.true span{
+text-decoration: line-through;
+color:#808080;
+}
+.task.true .delete-btn{
+    opacity: 0.7;
+}
